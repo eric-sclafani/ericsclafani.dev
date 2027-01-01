@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+    --navbar-bg-color: rgb(255, 255, 255);
+    --navbar-arrow-hover: rgb(240, 235, 235);
+    --navbar-arrow-active: rgb(179, 179, 179);
+
+    --home-card-bg-color: lightgray;
+    --home-card-active-color: #bababa;
+}
+
+.wrapper {
+    padding: 10px 50px 0 50px;
+}

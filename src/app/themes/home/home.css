@@ -1,0 +1,50 @@
+
+.home {
+    background-color: rgb(226 195 220);
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:auto auto;
+}
+
+.card {
+    border: 3px dashed darkred;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 18px;
+    background-color: var(--home-card-bg-color);
+
+    &:hover {
+        cursor: pointer;
+    }
+
+    &:active {
+        background-color: var(--home-card-active-color);
+    }
+
+}
+
+.about {
+    grid-column: 1/3;
+}
+
+
+.hobbies {
+    /*align-self: start;*/
+}
+
+
+.skills-wrapper {
+    display: flex;
+    gap: 5px;
+}
+
+.skill {
+    border: solid 2px;
+    padding: 10px;
+}
+
+.project {
+    display: flex;
+    flex-direction: column;
+}

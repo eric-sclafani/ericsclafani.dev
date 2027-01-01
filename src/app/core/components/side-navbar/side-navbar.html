@@ -1,0 +1,18 @@
+<div [class]="isOpen ? 'nav-open' : 'nav-closed'" class="navbar-wrapper">
+    <div (click)="onNavbarToggle()" class="nav-arrow">
+        <mat-icon [class.icon-rotated]="!isOpen" class="icon">chevron_left </mat-icon>
+    </div>
+    <div [hidden]="!isOpen">
+        <div class="select-message">Select a theme</div>
+        <div class="theme-select-btns">
+            @for (t of themes; track $index) {
+                <button [routerLink]="t.route" class="nav-button">
+                    <mat-icon>{{ t.icon }}</mat-icon>
+                    <span>{{ t.label }}</span>
+                </button>
+            }
+        </div>
+        <hr />
+        <div class="select-message">Other cool stuff</div>
+    </div>
+</div>

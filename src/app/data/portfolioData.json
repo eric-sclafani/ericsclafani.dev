@@ -1,0 +1,136 @@
+{
+    "about": [
+        "Graduated from Stony Brook University with my Master's in Computational Linguistics but pivoted to software development so I can afford to eat 🍽️.",
+        "I'm currently a Full Stack Software Developer at the Kings County District Attorney's Office (KCDA). I build data-driven applications for people who actually make a difference in other people's lives."
+    ],
+    "research": [
+        "My graduate research focused on using stylometric feature extraction to embed language data into high-dimensional vectors based on grammar.",
+        "These vectors were used for authorship attribution, the task of automatically identifying the author of a document by pinpointing common writing patterns.",
+        "This work was done for the government agency IARPA and funded under the HIATUS program."
+    ],
+    "skills": [
+        {
+            "label": "Frontend",
+            "items": [
+                {
+                    "skill": "TypeScript",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+                },
+                {
+                    "skill": "JavaScript",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                },
+                {
+                    "skill": "Angular",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg"
+                },
+                {
+                    "skill": "VueJS",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg"
+                },
+                {
+                    "skill": "HTML",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                }
+            ]
+        },
+        {
+            "label": "UI & Styling",
+            "items": [
+                {
+                    "skill": "CSS",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                },
+                {
+                    "skill": "Angular Material",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularmaterial/angularmaterial-original.svg"
+                },
+                {
+                    "skill": "Bootstrap CSS",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
+                },
+                {
+                    "skill": "Tailwind",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+                }
+            ]
+        },
+        {
+            "label": "Serverside",
+            "items": [
+                {
+                    "skill": "ASP.NET Core",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg"
+                },
+                {
+                    "skill": "C#",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+                },
+                {
+                    "skill": "Python",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                }
+            ]
+        },
+        {
+            "label": "Database",
+            "items": [
+                {
+                    "skill": "SQL Server",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
+                },
+                {
+                    "skill": "SQLite",
+                    "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg"
+                }
+            ]
+        }
+    ],
+    "hobbies": [
+        "Reading",
+        "Birdwatching",
+        "Long walks",
+        "Coding side projects",
+        "Videogames",
+        "Drawing pixel art"
+    ],
+    "links": [
+        {
+            "iconUrl": "mail",
+            "linkUrl": "mailto:eric.sclafani321@gmail.com"
+        },
+        {
+            "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg",
+            "linkUrl": "https://www.linkedin.com/in/eric-sclafani-64b337226/"
+        },
+        {
+            "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg",
+            "linkUrl": "https://github.com/eric-sclafani"
+        }
+    ],
+    "projects": [
+        {
+            "title": "Gram2Vec",
+            "desc": [
+                "Grammatical style embedding algorithm that embeds documents into a higher dimensional space by extracting the normalized relative frequencies of stylistic features present in the text",
+                "this is testing paragraph number 2. TODO: rewrite this part."
+            ],
+            "url": "https://github.com/eric-sclafani/gram2vec"
+        },
+        {
+            "title": "Syntax Regex Matcher (SRM)",
+            "desc": [
+                "SRM is a package for applying regular expressions to spaCy-generated parse trees to look for syntactic constructions in English sentences",
+                "this is testing paragraph number 2. TODO: rewrite this part."
+            ],
+            "url": "https://github.com/eric-sclafani/syntax-regex-matcher"
+        },
+        {
+            "title": "Headache Tracker",
+            "desc": [
+                "Headache tracking android app build in Flutter to keep track of my many headaches."
+            ],
+            "url": "https://github.com/eric-sclafani/headache_tracker"
+        }
+    ]
+}

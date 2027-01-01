@@ -1,0 +1,87 @@
+.navbar-wrapper {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+    border: solid 2px;
+    height: 100vh;
+    background-color: var(--navbar-bg-color);
+    position: relative;
+}
+.nav-open {
+    padding: 0 10px;
+}
+
+.nav-closed {
+    border: none;
+}
+
+.photo {
+    margin-top: 5px;
+}
+
+.nav-arrow {
+    position: absolute;
+    top: 50%;
+    left: 110%;
+    transform: translate(-40%, -60%);
+    background-color: var(--navbar-bg-color);
+    padding: 30px 0 30px 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border: 2px solid black;
+}
+
+.nav-arrow:hover {
+    cursor: pointer;
+    background-color: var(--navbar-arrow-hover);
+}
+
+.nav-arrow:active {
+    background-color: var(--navbar-arrow-active);
+}
+
+.icon {
+    transform: scale(2.5);
+    transition: rotate 0.1s;
+}
+
+.icon-rotated {
+    rotate: 180deg;
+}
+
+.select-message {
+    font-style: italic;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.theme-select-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.nav-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 5px;
+    width: 140px;
+    background-color: var(--navbar-bg-color);
+    font-size: 20px;
+    transition: background-color 0.2s ease-in-out;
+
+    &:hover {
+        background-color: rgb(197, 197, 197);
+        cursor: pointer;
+    }
+
+    &:active {
+        background-color: rgb(148, 148, 148);
+    }
+}

@@ -1,0 +1,74 @@
+<div class="home wrapper">
+
+
+    <div cdkDrag cdkDragBoundary=".wrapper" class="card about">
+        <h2>About Me</h2>
+        @for (a of about; track $index) {
+            <p>{{ a }}</p>
+        }
+    </div>
+
+    <div cdkDrag cdkDragBoundary=".wrapper" class="card research">
+        <h2>My Research</h2>
+        @for (r of research; track $index) {
+            <p>{{ r }}</p>
+        }
+    </div>
+
+    <div cdkDrag cdkDragBoundary=".wrapper" class="card skills">
+        <h2>What I'm good at</h2>
+        <div class="skills-wrapper">
+            @for (skillSection of skillSections; track $index) {
+                <div class="skill">
+                    <div>
+                        <strong>{{ skillSection.label }}</strong>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 5px">
+                        @for (skill of skillSection.items; track $index) {
+                            <div style="display:flex; align-items:center; gap:5px">
+                                <img [alt]="skill.skill" [ngSrc]="skill.iconUrl" height="20" width="20">
+                                <span>{{ skill.skill }}</span>
+                            </div>
+
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+
+    <div cdkDrag cdkDragBoundary=".wrapper" class="card hobbies">
+        <h2>Off the clock</h2>
+        @for (h of hobbies; track $index) {
+            <div>{{ h }}</div>
+        }
+    </div>
+
+    <div cdkDrag cdkDragBoundary=".wrapper" class="card projects">
+        <h2>Projects</h2>
+        @for (p of projects; track $index) {
+            <div class="project">
+                <h3>{{ p.title }}</h3>
+                <div>
+                    @for (d of p.desc; track $index) {
+                        <p>{{ d }}</p>
+                    }
+                </div>
+                <a [href]="p.url" target="_blank">{{ p.url }}</a>
+            </div>
+        }
+    </div>
+
+    <div cdkDrag cdkDragBoundary=".wrapper" class="card contact">
+        <h2>Contact me!</h2>
+        @for (link of links; track $index) {
+            <a [href]="link.linkUrl" target="_blank">
+                @if (link.iconUrl == 'mail') {
+                    <mat-icon>mail</mat-icon>
+                } @else {
+                    <img [ngSrc]="link.iconUrl" alt="contact-link" draggable="false" height="40" width="40"/>
+                }
+            </a>
+        }
+    </div>
+</div>
