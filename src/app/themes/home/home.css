@@ -1,27 +1,42 @@
 
 .home {
-    background-color: rgb(226 195 220);
+    background-color: rgb(156 134 134);
     display: grid;
     grid-gap: 10px;
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:1fr 1fr 1fr;
     grid-template-rows:auto auto;
 }
 
 .card {
-    border: 3px dashed darkred;
-    border-radius: 5px;
+    border-radius: 4px;
     padding: 10px;
     font-size: 18px;
+
+    background: linear-gradient(90deg, #333 50%, transparent 0) repeat-x,
+    linear-gradient(90deg, #333 50%, transparent 0) repeat-x,
+    linear-gradient(0deg, #333 50%, transparent 0) repeat-y,
+    linear-gradient(0deg, #333 50%, transparent 0) repeat-y;
+
+    background-size: 8px 3px, 8px 3px, 3px 8px, 3px 8px;
+    background-position: 0 0, 0 100%, 0 0, 100% 0;
     background-color: var(--home-card-bg-color);
 
     &:hover {
-        cursor: pointer;
+        cursor: grab;
+        animation: linearGradientMove .3s infinite linear;
     }
 
     &:active {
         background-color: var(--home-card-active-color);
+        cursor: grabbing;
     }
 
+}
+
+@keyframes linearGradientMove {
+    100% {
+        background-position: 8px 0, -8px 100%, 0 -8px, 100% 8px;
+    }
 }
 
 .about {
@@ -29,8 +44,8 @@
 }
 
 
-.hobbies {
-    /*align-self: start;*/
+.hobbies, .skills, .about {
+    align-self: start;
 }
 
 

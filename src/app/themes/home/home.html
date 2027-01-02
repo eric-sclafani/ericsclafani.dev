@@ -1,6 +1,5 @@
 <div class="home wrapper">
 
-
     <div cdkDrag cdkDragBoundary=".wrapper" class="card about">
         <h2>About Me</h2>
         @for (a of about; track $index) {
@@ -12,6 +11,22 @@
         <h2>My Research</h2>
         @for (r of research; track $index) {
             <p>{{ r }}</p>
+        }
+    </div>
+
+    <div cdkDrag cdkDragBoundary=".wrapper" class="card projects">
+        <h2>Projects</h2>
+        <em>Collection of side projects and research code</em>
+        @for (p of projects; track $index) {
+            <div class="project">
+                <h3>{{ p.title }}</h3>
+                <div>
+                    @for (d of p.desc; track $index) {
+                        <p>{{ d }}</p>
+                    }
+                </div>
+                <a [href]="p.url" target="_blank">{{ p.url }}</a>
+            </div>
         }
     </div>
 
@@ -44,20 +59,6 @@
         }
     </div>
 
-    <div cdkDrag cdkDragBoundary=".wrapper" class="card projects">
-        <h2>Projects</h2>
-        @for (p of projects; track $index) {
-            <div class="project">
-                <h3>{{ p.title }}</h3>
-                <div>
-                    @for (d of p.desc; track $index) {
-                        <p>{{ d }}</p>
-                    }
-                </div>
-                <a [href]="p.url" target="_blank">{{ p.url }}</a>
-            </div>
-        }
-    </div>
 
     <div cdkDrag cdkDragBoundary=".wrapper" class="card contact">
         <h2>Contact me!</h2>
